@@ -5,7 +5,7 @@
 Me chamo Gustavo Ferreira, tenho 18 anos e sou natural de São Bernardo do Campo. Atualmente, estou cursando Engenharia de Software na [FIAP](https://www.fiap.com.br/). Tenho grande interesse por tecnologia e estou sempre buscando aprender novas ferramentas, enquanto busco constantemente evoluir minhas habilidades e construir soluções práticas.
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/gustavo-ferreira-silva-441555306/" target="_blank">
+    <a href="https://www.linkedin.com/in/gustavo-ferreira-silva-441555306/">
         <img 
             alt="LinkedIn" 
             title="Confira meu perfil no LinkedIn" 
