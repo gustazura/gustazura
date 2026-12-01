@@ -2,7 +2,7 @@
 
 **`Estudante de Engenharia de Software`**
 
-Me chamo Gustavo Ferreira, tenho 18 anos e sou natural de São Bernardo do Campo. Atualmente, estou cursando Engenharia de Software na [FIAP](https://www.fiap.com.br/). Tenho grande interesse por tecnologia e estou sempre buscando aprender novas ferramentas, enquanto busco constantemente evoluir minhas habilidades e construir soluções práticas.
+Me chamo Gustavo Ferreira, tenho 19 anos e sou natural de São Bernardo do Campo. Atualmente, estou cursando o terceiro semestre de Engenharia de Software na [FIAP](https://www.fiap.com.br/), na unidade da Avenida Paulista. Tenho grande interesse por tecnologia e estou sempre buscando aprender novas ferramentas, enquanto busco constantemente evoluir minhas habilidades e construir soluções práticas.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/gustavo-ferreira-silva-441555306/">
@@ -58,6 +58,14 @@ Me chamo Gustavo Ferreira, tenho 18 anos e sou natural de São Bernardo do Campo
 />
 <img 
     align="left" 
+    alt="React" 
+    title="React"
+    width="40px" 
+    style="padding-right: 12px;" 
+    src="https://img.icons8.com/?size=100&id=bzf0DqjXFHIW&format=png&color=000000" 
+/>
+<img 
+    align="left" 
     alt="Python" 
     title="Python"
     width="40px" 
@@ -72,31 +80,27 @@ Me chamo Gustavo Ferreira, tenho 18 anos e sou natural de São Bernardo do Campo
     style="padding-right: 12px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
-
 <img
     align="left" 
-    alt="Git" 
-    title="Git"
+    alt="SQL" 
+    title="SQL"
     width="40px" 
     style="padding-right: 12px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
+    src="https://img.icons8.com/?size=100&id=J6KcaRLsTgpZ&format=png&color=000000"
 />
-
 <img
     align="left" 
-    alt="MySQL" 
-    title="MySQL"
+    alt="Kotlin" 
+    title="Kotlin"
     width="40px" 
     style="padding-right: 12px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"
+    src="https://img.icons8.com/?size=100&id=ZoxjA0jZDdFZ&format=png&color=000000"
 />
-
-
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-![https://github-readme-stats-sigma-five.vercel.app/api?username=gustazura&show_icons=true&theme=tokyonight](https://github-readme-stats-sigma-five.vercel.app/api?username=gustazura&show_icons=true&theme=tokyonight)
-
-![Tecnologias](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gustazura&layout=compact&theme=tokyonight&custom_title=Tecnologias&langs_count=8&v=3)
+<img
+    align="left" 
+    alt="Excel" 
+    title="Excel"
+    width="40px" 
+    style="padding-right: 12px;" 
+    src="https://img.icons8.com/?size=100&id=13654&format=png&color=000000"
+/>
